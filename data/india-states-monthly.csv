@@ -108,6 +108,7 @@ Andaman & Nicobar Islands,2026-06,49,0.05182
 Andaman & Nicobar Islands,2026-07,62,0.0482
 Andaman & Nicobar Islands,2026-08,49,0.05206
 Andaman & Nicobar Islands,2026-09,50,0.05658
+Andaman & Nicobar Islands,2026-10,44,0.06562
 Andhra Pradesh,2017-07,10,
 Andhra Pradesh,2017-08,1889,
 Andhra Pradesh,2017-09,1802,
@@ -218,6 +219,7 @@ Andhra Pradesh,2026-06,3548,36.129
 Andhra Pradesh,2026-07,3366,38.174
 Andhra Pradesh,2026-08,3438,37.099
 Andhra Pradesh,2026-09,3599,36.329
+Andhra Pradesh,2026-10,4307,37.734
 Arunachal Pradesh,2017-08,13,
 Arunachal Pradesh,2017-09,9,
 Arunachal Pradesh,2017-10,13,
@@ -327,6 +329,7 @@ Arunachal Pradesh,2026-06,92,0.15267
 Arunachal Pradesh,2026-07,92,0.19994
 Arunachal Pradesh,2026-08,98,0.21934
 Arunachal Pradesh,2026-09,136,0.21477
+Arunachal Pradesh,2026-10,94,0.21767
 Assam,2017-08,703,
 Assam,2017-09,673,
 Assam,2017-10,625,
@@ -436,6 +439,7 @@ Assam,2026-06,1492,11.406
 Assam,2026-07,1377,11.05
 Assam,2026-08,3679,11.543
 Assam,2026-09,2415,12.057
+Assam,2026-10,1934,12.66
 Bihar,2017-07,1,
 Bihar,2017-08,786,
 Bihar,2017-09,674,
@@ -546,6 +550,7 @@ Bihar,2026-06,1600,15.143
 Bihar,2026-07,1776,14.903
 Bihar,2026-08,1686,14.442
 Bihar,2026-09,1700,14.406
+Bihar,2026-10,1827,16.611
 Chandigarh,2017-08,175,
 Chandigarh,2017-09,148,
 Chandigarh,2017-10,145,
@@ -655,6 +660,7 @@ Chandigarh,2026-06,229,1.686
 Chandigarh,2026-07,245,1.7706
 Chandigarh,2026-08,230,1.6934
 Chandigarh,2026-09,238,1.8329
+Chandigarh,2026-10,254,1.9739
 Chhattisgarh,2017-07,1,
 Chhattisgarh,2017-08,1630,
 Chhattisgarh,2017-09,1599,
@@ -765,6 +771,7 @@ Chhattisgarh,2026-06,2760,14.618
 Chhattisgarh,2026-07,2690,13.84
 Chhattisgarh,2026-08,2515,12.648
 Chhattisgarh,2026-09,2366,13.462
+Chhattisgarh,2026-10,2502,15.449
 Delhi,2017-07,3,
 Delhi,2017-08,3255,
 Delhi,2017-09,3405,
@@ -875,6 +882,7 @@ Delhi,2026-06,5987,38.847
 Delhi,2026-07,6460,41.191
 Delhi,2026-08,6216,39.715
 Delhi,2026-09,6354,44.322
+Delhi,2026-10,9298,51.165
 Goa,2017-08,405,
 Goa,2017-09,352,
 Goa,2017-10,346,
@@ -984,6 +992,7 @@ Goa,2026-06,604,3.3818
 Goa,2026-07,622,3.134
 Goa,2026-08,531,3.075
 Goa,2026-09,494,3.0164
+Goa,2026-10,687,3.7808
 Gujarat,2017-07,3,
 Gujarat,2017-08,6015,
 Gujarat,2017-09,5721,
@@ -1094,6 +1103,7 @@ Gujarat,2026-06,11743,135.78
 Gujarat,2026-07,12923,135.23
 Gujarat,2026-08,12047,150.23
 Gujarat,2026-09,12222,149.11
+Gujarat,2026-10,13516,171.83
 Haryana,2017-07,1,
 Haryana,2017-08,4671,
 Haryana,2017-09,5440,
@@ -1204,6 +1214,7 @@ Haryana,2026-06,10065,146.23
 Haryana,2026-07,11892,153.59
 Haryana,2026-08,10184,152.22
 Haryana,2026-09,10097,153.09
+Haryana,2026-10,11529,178.46
 Himachal Pradesh,2017-08,823,
 Himachal Pradesh,2017-09,746,
 Himachal Pradesh,2017-10,700,
@@ -1313,6 +1324,7 @@ Himachal Pradesh,2026-06,661,8.1594
 Himachal Pradesh,2026-07,736,8.1256
 Himachal Pradesh,2026-08,668,7.6233
 Himachal Pradesh,2026-09,640,8.1954
+Himachal Pradesh,2026-10,704,8.4622
 Jammu & Kashmir,2017-08,265,
 Jammu & Kashmir,2017-09,320,
 Jammu & Kashmir,2017-10,288,
@@ -1420,8 +1432,9 @@ Jammu & Kashmir,2026-04,914,4.3487
 Jammu & Kashmir,2026-05,451,4.4532
 Jammu & Kashmir,2026-06,470,4.6883
 Jammu & Kashmir,2026-07,578,4.6171
-Jammu & Kashmir,2026-08,519,
+Jammu & Kashmir,2026-08,519,4.6373
 Jammu & Kashmir,2026-09,487,4.8637
+Jammu & Kashmir,2026-10,705,5.0229
 Jharkhand,2017-08,1582,
 Jharkhand,2017-09,1640,
 Jharkhand,2017-10,1747,
@@ -1531,6 +1544,7 @@ Jharkhand,2026-06,2033,12.944
 Jharkhand,2026-07,2917,13.393
 Jharkhand,2026-08,2601,12.561
 Jharkhand,2026-09,2456,13.405
+Jharkhand,2026-10,2821,13.998
 Karnataka,2017-07,2,
 Karnataka,2017-08,6976,
 Karnataka,2017-09,6140,
@@ -1641,6 +1655,7 @@ Karnataka,2026-06,12937,138.95
 Karnataka,2026-07,13854,146.96
 Karnataka,2026-08,14148,143.96
 Karnataka,2026-09,13884,144.31
+Karnataka,2026-10,15922,157.06
 Kerala,2017-08,1534,
 Kerala,2017-09,1543,
 Kerala,2017-10,1457,
@@ -1750,6 +1765,7 @@ Kerala,2026-06,3159,28.393
 Kerala,2026-07,3152,31.217
 Kerala,2026-08,3078,30.051
 Kerala,2026-09,3328,31.819
+Kerala,2026-10,3486,30.766
 Ladakh,2020-01,,0.00034
 Ladakh,2020-02,4,0.00041
 Ladakh,2020-03,1,0.00028
@@ -1831,6 +1847,7 @@ Ladakh,2026-06,26,0.04069
 Ladakh,2026-07,57,0.0413
 Ladakh,2026-08,48,0.03831
 Ladakh,2026-09,50,0.03961
+Ladakh,2026-10,63,0.03851
 Madhya Pradesh,2017-07,1,
 Madhya Pradesh,2017-08,2112,
 Madhya Pradesh,2017-09,1906,
@@ -1941,6 +1958,7 @@ Madhya Pradesh,2026-06,3022,25.227
 Madhya Pradesh,2026-07,3291,25.544
 Madhya Pradesh,2026-08,3305,23.516
 Madhya Pradesh,2026-09,3198,25.024
+Madhya Pradesh,2026-10,3768,28.472
 Maharashtra,2017-07,8,
 Maharashtra,2017-08,13591,
 Maharashtra,2017-09,13048,
@@ -2051,6 +2069,7 @@ Maharashtra,2026-06,30714,223.01
 Maharashtra,2026-07,32210,222.7
 Maharashtra,2026-08,28779,229.09
 Maharashtra,2026-09,29986,224.18
+Maharashtra,2026-10,35150,246.57
 Manipur,2017-08,14,
 Manipur,2017-09,14,
 Manipur,2017-10,20,
@@ -2160,6 +2179,7 @@ Manipur,2026-06,64,0.10482
 Manipur,2026-07,45,0.09957
 Manipur,2026-08,46,0.08877
 Manipur,2026-09,92,0.10909
+Manipur,2026-10,90,0.09811
 Meghalaya,2017-08,77,
 Meghalaya,2017-09,63,
 Meghalaya,2017-10,65,
@@ -2269,6 +2289,7 @@ Meghalaya,2026-06,163,0.63693
 Meghalaya,2026-07,179,0.58797
 Meghalaya,2026-08,163,0.67072
 Meghalaya,2026-09,164,0.70848
+Meghalaya,2026-10,216,0.72051
 Mizoram,2017-08,6,
 Mizoram,2017-09,8,
 Mizoram,2017-10,10,
@@ -2378,6 +2399,7 @@ Mizoram,2026-06,32,0.0387
 Mizoram,2026-07,28,0.03872
 Mizoram,2026-08,33,0.04328
 Mizoram,2026-09,38,0.04669
+Mizoram,2026-10,50,0.04719
 Nagaland,2017-08,14,
 Nagaland,2017-09,13,
 Nagaland,2017-10,15,
@@ -2487,6 +2509,7 @@ Nagaland,2026-06,88,0.09716
 Nagaland,2026-07,76,0.13377
 Nagaland,2026-08,67,0.14358
 Nagaland,2026-09,76,0.1458
+Nagaland,2026-10,73,0.15651
 Odisha,2017-08,1910,
 Odisha,2017-09,1716,
 Odisha,2017-10,1801,
@@ -2596,6 +2619,7 @@ Odisha,2026-06,4497,22.261
 Odisha,2026-07,4339,21.153
 Odisha,2026-08,3895,20.857
 Odisha,2026-09,4356,21.333
+Odisha,2026-10,4744,23.399
 Puducherry,2017-08,208,
 Puducherry,2017-09,184,
 Puducherry,2017-10,144,
@@ -2705,6 +2729,7 @@ Puducherry,2026-06,172,2.181
 Puducherry,2026-07,203,2.2453
 Puducherry,2026-08,195,2.1687
 Puducherry,2026-09,179,2.2063
+Puducherry,2026-10,179,2.2868
 Punjab,2017-07,3,
 Punjab,2017-08,1522,
 Punjab,2017-09,1289,
@@ -2815,6 +2840,7 @@ Punjab,2026-06,2491,48.435
 Punjab,2026-07,2654,48.636
 Punjab,2026-08,2427,48.67
 Punjab,2026-09,2549,51.928
+Punjab,2026-10,2856,56.296
 Rajasthan,2017-07,5,
 Rajasthan,2017-08,2540,
 Rajasthan,2017-09,2284,
@@ -2925,6 +2951,7 @@ Rajasthan,2026-06,4173,46.061
 Rajasthan,2026-07,4469,46.431
 Rajasthan,2026-08,4148,44.688
 Rajasthan,2026-09,4151,46.654
+Rajasthan,2026-10,4937,52.238
 Sikkim,2017-08,160,
 Sikkim,2017-09,156,
 Sikkim,2017-10,140,
@@ -3034,6 +3061,7 @@ Sikkim,2026-06,170,0.14677
 Sikkim,2026-07,164,0.15109
 Sikkim,2026-08,170,0.14883
 Sikkim,2026-09,194,0.15136
+Sikkim,2026-10,221,0.13871
 Tamil Nadu,2017-07,6,
 Tamil Nadu,2017-08,6626,
 Tamil Nadu,2017-09,6185,
@@ -3144,6 +3172,7 @@ Tamil Nadu,2026-06,9776,133.26
 Tamil Nadu,2026-07,10414,140.53
 Tamil Nadu,2026-08,10189,134.51
 Tamil Nadu,2026-09,10188,138.65
+Tamil Nadu,2026-10,11661,145.1
 Telangana,2017-07,3,
 Telangana,2017-08,2759,
 Telangana,2017-09,2717,
@@ -3254,6 +3283,7 @@ Telangana,2026-06,5050,59.847
 Telangana,2026-07,5819,62.833
 Telangana,2026-08,5343,62.912
 Telangana,2026-09,5327,60.646
+Telangana,2026-10,5958,66.878
 Tripura,2017-08,37,
 Tripura,2017-09,34,
 Tripura,2017-10,57,
@@ -3363,6 +3393,7 @@ Tripura,2026-06,92,0.57881
 Tripura,2026-07,111,0.56398
 Tripura,2026-08,90,0.61121
 Tripura,2026-09,86,0.6383
+Tripura,2026-10,115,0.66194
 Uttar Pradesh,2017-07,3,
 Uttar Pradesh,2017-08,4727,
 Uttar Pradesh,2017-09,4840,
@@ -3473,6 +3504,7 @@ Uttar Pradesh,2026-06,9165,107.22
 Uttar Pradesh,2026-07,9651,105.38
 Uttar Pradesh,2026-08,9092,98.864
 Uttar Pradesh,2026-09,8882,106.08
+Uttar Pradesh,2026-10,10235,122.45
 Uttarakhand,2017-08,1693,
 Uttarakhand,2017-09,1471,
 Uttarakhand,2017-10,1686,
@@ -3582,6 +3614,7 @@ Uttarakhand,2026-06,1334,16.138
 Uttarakhand,2026-07,1448,16.669
 Uttarakhand,2026-08,1303,14.855
 Uttarakhand,2026-09,1277,16.897
+Uttarakhand,2026-10,1776,18.376
 West Bengal,2017-07,3,
 West Bengal,2017-08,3009,
 West Bengal,2017-09,2943,
@@ -3692,3 +3725,4 @@ West Bengal,2026-06,5082,61.468
 West Bengal,2026-07,5564,61.499
 West Bengal,2026-08,5053,62.513
 West Bengal,2026-09,5549,64.228
+West Bengal,2026-10,6055,66.777
