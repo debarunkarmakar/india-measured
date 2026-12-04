@@ -1,6 +1,6 @@
 # India, measured
 
-**India's economy, from official sources.** 186 indicators from India's statistics ministry, the Reserve Bank, the IMF
+**India's economy, from official sources.** 194 indicators from India's statistics ministry, the Reserve Bank, the IMF
 and the World Bank, among others: daily, weekly, monthly and quarterly figures, every state, IMF projections and
 history back to 1960 and beyond. Every chart can be read as a table, compared with other countries and downloaded.
 
